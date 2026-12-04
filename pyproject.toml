@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "secret-sentry"
+version = "0.1.0"
+description = "Scan a folder for secrets before they get committed"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+secret-sentry = "secretsentry.cli:main"
+
+[tool.setuptools]
+packages = ["secretsentry"]
